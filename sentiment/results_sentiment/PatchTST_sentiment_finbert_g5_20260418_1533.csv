@@ -1,0 +1,6 @@
+group,model,stock,requested_horizon,actual_horizon,fallback,fallback_reason,normalization,sentiment,n_windows,n_pairs,mae,mse,r2,mae_raw,mse_raw,r2_raw
+5,PatchTST,KO,3,3,False,,MinMaxScaler+PartialRevIN+xattn_sent,finbert_avg_scaled,484,1452,0.06100685,0.00548029,0.074837,2.3037,7.8927,-0.080572
+5,PatchTST,AMD,3,3,False,,MinMaxScaler+PartialRevIN+xattn_sent,finbert_avg_scaled,214,642,0.06455444,0.0065989,0.254189,9.8368,153.2243,0.254189
+5,PatchTST,TSM,3,3,False,,MinMaxScaler+PartialRevIN+xattn_sent,finbert_avg_scaled,465,1395,0.05492635,0.00431775,0.418264,7.1761,73.7016,0.418264
+5,PatchTST,GOOG,3,3,False,,MinMaxScaler+PartialRevIN+xattn_sent,finbert_avg_scaled,132,396,0.00356512,1.79e-05,0.058294,5.1906,37.9403,0.058294
+5,PatchTST,WMT,3,3,False,,MinMaxScaler+PartialRevIN+xattn_sent,finbert_avg_scaled,139,417,0.05206337,0.00362297,0.011743,3.8354,19.492,0.030357

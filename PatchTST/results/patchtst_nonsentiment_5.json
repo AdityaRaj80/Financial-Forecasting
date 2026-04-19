@@ -1,0 +1,29 @@
+{
+  "group_size": 5,
+  "sentiment_type": "nonsentiment",
+  "per_stock": [
+    {
+      "stock": "KO",
+      "error": "Input contains NaN."
+    },
+    {
+      "stock": "AMD",
+      "error": "Input contains NaN."
+    },
+    {
+      "stock": "TSM",
+      "error": "Input contains NaN."
+    },
+    {
+      "stock": "GOOG",
+      "error": "Input contains NaN."
+    },
+    {
+      "stock": "WMT",
+      "error": "Input contains NaN."
+    }
+  ],
+  "mean_mae": null,
+  "mean_mse": null,
+  "mean_r2": null
+}

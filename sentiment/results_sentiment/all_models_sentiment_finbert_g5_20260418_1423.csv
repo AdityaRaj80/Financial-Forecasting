@@ -1,0 +1,16 @@
+group,model,stock,requested_horizon,actual_horizon,fallback,fallback_reason,normalization,sentiment,n_windows,n_pairs,mae,mse,r2,mae_raw,mse_raw,r2_raw
+5,TimesNet,KO,50,50,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,437,21850,0.67959356,0.5423426,-89.316284,23.6266,649.696,-86.743927
+5,TimesNet,AMD,50,50,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,167,8350,0.08098975,0.00960838,-0.828066,12.3412,223.1034,-0.828066
+5,TimesNet,TSM,50,50,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,418,20900,0.10307945,0.01618074,-1.627575,13.4673,276.1958,-1.627576
+5,TimesNet,GOOG,50,50,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,85,4250,0.10419707,0.01476634,-941.424072,54.8634,3354.2151,-99.991257
+5,TimesNet,WMT,50,50,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,92,4600,0.47560403,0.28152922,-127.936752,35.2185,1543.7375,-127.936859
+5,TimesNet,KO,100,100,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,387,38700,0.39160097,0.17431124,-32.390011,13.7866,215.1118,-32.417198
+5,TimesNet,AMD,100,100,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,117,11700,0.08636148,0.01058155,-1.370573,13.1598,245.7,-1.370573
+5,TimesNet,TSM,100,100,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,368,36800,0.13943744,0.02671639,-3.26367,18.2175,456.0333,-3.26367
+5,TimesNet,GOOG,100,100,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,35,3500,0.09449383,0.01426815,-838.755249,133.4384,29674.418,-822.92334
+5,TimesNet,WMT,100,100,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,42,4200,0.2871162,0.09312744,-39.981571,21.2607,510.6548,-39.981579
+5,TimesNet,KO,200,200,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,287,57400,0.50044882,0.27827176,-54.606758,17.5733,343.1268,-54.606758
+5,TimesNet,AMD,200,200,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,17,3400,0.09339371,0.01267395,-0.884942,14.2313,294.2848,-0.884942
+5,TimesNet,TSM,200,200,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,268,53600,0.14828752,0.03133265,-3.848487,19.2554,522.5849,-3.737478
+5,TimesNet,GOOG,200,200,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,0,0,,,,,,
+5,TimesNet,WMT,200,200,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,0,0,,,,,,

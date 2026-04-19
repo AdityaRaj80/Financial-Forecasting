@@ -1,0 +1,11 @@
+# Core sentiment pipeline dependencies
+pandas>=2.0
+tqdm>=4.66
+torch>=2.1
+transformers>=4.38
+sentencepiece>=0.1.99     # needed by some tokenisers
+accelerate>=0.27          # optional: faster multi-GPU / CPU offload
+
+# Already present in base env (listed for completeness)
+# numpy
+# scikit-learn

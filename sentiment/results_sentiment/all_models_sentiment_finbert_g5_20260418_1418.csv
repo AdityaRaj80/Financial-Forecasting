@@ -1,0 +1,11 @@
+group,model,stock,requested_horizon,actual_horizon,fallback,fallback_reason,normalization,sentiment,n_windows,n_pairs,mae,mse,r2,mae_raw,mse_raw,r2_raw
+5,TimesNet,KO,3,3,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,484,1452,0.02884041,0.00137526,0.767833,1.8102,5.3196,0.2717
+5,TimesNet,AMD,3,3,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,214,642,0.02300316,0.00090071,0.898201,3.5052,20.9143,0.898201
+5,TimesNet,TSM,3,3,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,465,1395,0.01857528,0.00058029,0.921816,2.4269,9.9053,0.921816
+5,TimesNet,GOOG,3,3,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,132,396,0.00704947,7.755e-05,-3.080267,10.2635,164.3894,-3.080269
+5,TimesNet,WMT,3,3,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,139,417,0.03203014,0.00166501,0.545826,2.645,10.6972,0.467863
+5,TimesNet,KO,10,10,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,477,4770,0.0544708,0.00489778,0.182535,2.4111,8.6185,-0.166583
+5,TimesNet,AMD,10,10,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,207,2070,0.03709175,0.00238715,0.689346,5.652,55.4288,0.689345
+5,TimesNet,TSM,10,10,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,458,4580,0.02962134,0.00150497,0.784466,3.87,25.689,0.784466
+5,TimesNet,GOOG,10,10,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,125,1250,0.01098091,0.0001684,-7.780998,15.9874,356.9703,-7.781002
+5,TimesNet,WMT,10,10,False,,MinMaxScaler+raw_sent,finbert_avg_scaled,132,1320,0.05505064,0.00441779,-0.421395,4.0366,23.7905,-0.39593
